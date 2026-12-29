@@ -1,16 +1,10 @@
 # OpenHub
 
-```
-      .--.                         .--.
-   .-(    )-.___________________.-(    )-.
-  (   __   )                     (   __   )
-   \_/  \_/  ╭══════╦══════╮   \_/  \_/
-    )    (───╢      ║      ╟───(    (
-   /      \  ╰══════╩══════╯  /      \
-  '--------'                   '--------'
+<p align="center">
+  <img src="assets/openhub-logo-oled-dark.svg" alt="OpenHub logo" width="720" />
+</p>
 
-  OpenHub — store • share • agentically share
-```
+<p align="center"><strong>OpenHub — store • share • agentically share</strong></p>
 
 **OpenHub** is a simplified, local-first GitHub-meets-Google-Docs/Drive CLI.
 
