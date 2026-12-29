@@ -1,28 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="OpenHub icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <defs>
-    <style>
-      .bg { fill: #000000; }
-      .muted { stroke: #5f6a72; fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-      .mint { stroke: #A6FFCB; fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-      .blue { stroke: #7CC7FF; fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-      .mint-fill { fill: #A6FFCB; }
-      .blue-fill { fill: #7CC7FF; }
-      .text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 54px; font-weight: 700; }
-    </style>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowStrong" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadowDeep" x="-40%" y="-10%" width="210%" height="270%">
+      <feDropShadow dx="0" dy="16" stdDeviation="9" flood-color="#000000" flood-opacity="0.99"/>
+      <feDropShadow dx="0" dy="46" stdDeviation="30" flood-color="#000000" flood-opacity="0.96"/>
+      <feDropShadow dx="26" dy="64" stdDeviation="46" flood-color="#005E78" flood-opacity="0.42"/>
+      <feDropShadow dx="-14" dy="28" stdDeviation="20" flood-color="#000000" flood-opacity="0.86"/>
+      <feDropShadow dx="10" dy="82" stdDeviation="34" flood-color="#000000" flood-opacity="0.62"/>
+      <feDropShadow dx="4" dy="100" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="groundShadow" x="-35%" y="-70%" width="170%" height="260%">
+      <feGaussianBlur stdDeviation="30" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="nodeGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="palmGlow" cx="50%" cy="46%" r="45%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#00A8CC" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="35%" y2="100%">
+      <stop offset="0%" stop-color="#C8FAFF"/>
+      <stop offset="40%" stop-color="#52E8FF"/>
+      <stop offset="100%" stop-color="#0098BE"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="0%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#ECFEFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#46E6FF" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D8F9FF"/>
+    </linearGradient>
   </defs>
-  <rect class="bg" x="0" y="0" width="512" height="512" rx="96"/>
-  <g transform="translate(256 210)">
-    <path class="muted" d="M-170 -45 C-140 -45 -120 -28 -100 -15 L-60 5" />
-    <path class="mint" d="M-150 -10 C-140 -32 -125 -42 -108 -42 C-90 -42 -76 -28 -72 -10 L-72 28 C-76 48 -92 58 -108 58 C-124 58 -140 48 -148 30" />
-    <path class="muted" d="M170 -45 C140 -45 120 -28 100 -15 L60 5" />
-    <path class="blue" d="M150 -10 C140 -32 125 -42 108 -42 C90 -42 76 -28 72 -10 L72 28 C76 48 92 58 108 58 C124 58 140 48 148 30" />
-    <rect class="mint" x="-60" y="-8" width="60" height="42" rx="8"/>
-    <rect class="blue" x="0" y="-8" width="60" height="42" rx="8"/>
-    <path class="mint" d="M-85 8 L-60 -2 L-60 38 L-85 28 Z" />
-    <path class="blue" d="M85 8 L60 -2 L60 38 L85 28 Z" />
-    <path class="muted" d="M-60 14 L60 14" />
-    <path class="muted" d="M0 -20 L0 -8" />
-    <path class="muted" d="M0 34 L0 50" />
+  <rect width="1024" height="1024" fill="#000000"/>
+  <ellipse cx="520" cy="420" rx="320" ry="310" fill="url(#palmGlow)"/>
+
+  <!-- ground shadow layers (max depth) -->
+  <ellipse cx="575" cy="778" rx="390" ry="135" fill="#000E14" opacity="0.99" filter="url(#groundShadow)"/>
+  <ellipse cx="562" cy="762" rx="340" ry="105" fill="#000000" opacity="0.97"/>
+  <ellipse cx="570" cy="748" rx="255" ry="70" fill="#001C26" opacity="0.68" filter="url(#glow)"/>
+  <ellipse cx="578" cy="736" rx="165" ry="42" fill="#00323F" opacity="0.42"/>
+  <ellipse cx="584" cy="728" rx="100" ry="22" fill="#004655" opacity="0.22"/>
+  <ellipse cx="590" cy="722" rx="55" ry="12" fill="#005A6A" opacity="0.12"/>
+
+  <!-- hand shadow (deep) -->
+  <g filter="url(#shadowDeep)" opacity="0.82">
+    <path d="M394 646 C370 638 346 616 336 586 L312 506 C302 476 318 454 342 462 C358 468 378 488 396 512 L400 522 L400 348 C400 320 420 298 446 296 C472 294 494 316 496 344 L500 468 L504 272 C506 242 528 220 556 220 C584 220 604 244 604 274 L604 470 L610 296 C612 268 634 250 660 252 C686 254 704 278 702 306 L698 488 L704 370 C706 344 726 328 750 330 C772 332 786 356 782 384 L768 572 C760 648 710 708 634 732 L520 748 C462 748 426 714 404 672 Z" fill="#040C0F" stroke="none"/>
   </g>
-  <text class="text" x="256" y="395" text-anchor="middle"><tspan class="blue-fill">Open</tspan><tspan class="mint-fill">Hub</tspan></text>
+
+  <!-- outer bloom -->
+  <g filter="url(#glowStrong)" opacity="0.28" fill="none" stroke="#00D8FF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M394 646 C370 638 346 616 336 586 L312 506 C302 476 318 454 342 462 C358 468 378 488 396 512 L400 522 L400 348 C400 320 420 298 446 296 C472 294 494 316 496 344 L500 468 L504 272 C506 242 528 220 556 220 C584 220 604 244 604 274 L604 470 L610 296 C612 268 634 250 660 252 C686 254 704 278 702 306 L698 488 L704 370 C706 344 726 328 750 330 C772 332 786 356 782 384 L768 572 C760 648 710 708 634 732 L520 748 C462 748 426 714 404 672 Z"/>
+  </g>
+
+  <!-- main hand silhouette -->
+  <g filter="url(#glow)" fill="none" stroke="url(#strokeGrad)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M394 646 C370 638 346 616 336 586 L312 506 C302 476 318 454 342 462 C358 468 378 488 396 512 L400 522 L400 348 C400 320 420 298 446 296 C472 294 494 316 496 344 L500 468 L504 272 C506 242 528 220 556 220 C584 220 604 244 604 274 L604 470 L610 296 C612 268 634 250 660 252 C686 254 704 278 702 306 L698 488 L704 370 C706 344 726 328 750 330 C772 332 786 356 782 384 L768 572 C760 648 710 708 634 732 L520 748 C462 748 426 714 404 672 Z"/>
+  </g>
+
+  <!-- definition -->
+  <g fill="none" stroke="url(#innerGrad)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M408 638 C388 628 368 608 358 582 L336 514 C330 494 342 482 356 488 C372 494 388 512 404 534 L416 548 L416 350 C416 330 432 314 450 314 C468 314 482 332 484 352 L488 484 L518 286 C520 262 538 246 558 246 C578 246 590 264 590 288 L590 484 L624 312 C626 290 644 276 662 278 C680 280 690 300 688 322 L684 502 L716 388 C718 366 732 354 748 356 C764 358 770 376 768 398 L754 572 C746 640 700 690 630 712 L522 726 C472 726 442 696 422 660 Z" stroke-width="2.2" opacity="0.55"/>
+    
+    <path d="M496 484 C510 498 530 504 552 500" stroke-width="2.8" opacity="0.62"/>
+    <path d="M602 488 C620 498 642 502 662 496" stroke-width="2.8" opacity="0.58"/>
+    <path d="M686 512 C700 520 716 522 730 516" stroke-width="2.4" opacity="0.52"/>
+    <path d="M406 548 C394 564 380 580 364 598" stroke-width="2.6" opacity="0.52"/>
+    <path d="M430 334 C444 324 460 324 474 334" stroke-width="2.2" opacity="0.48"/>
+    <path d="M532 260 C548 250 566 250 580 260" stroke-width="2.2" opacity="0.48"/>
+    <path d="M638 290 C652 282 668 282 682 290" stroke-width="2.2" opacity="0.48"/>
+    <path d="M728 364 C740 356 752 356 762 366" stroke-width="2" opacity="0.42"/>
+    <path d="M332 498 C340 488 352 486 362 494" stroke-width="2" opacity="0.38"/>
+
+  </g>
+
+  <!-- subtle inner palm glow -->
+  <ellipse cx="552" cy="585" rx="100" ry="80" fill="#00E5FF" opacity="0.05" filter="url(#glowStrong)"/>
+
+  
+  <!-- subtle hub node in palm -->
+  <g filter="url(#nodeGlow)">
+    <g stroke="#8AF1FF" stroke-width="2" stroke-linecap="round" opacity="0.58">
+      <line x1="552" y1="585" x2="552" y2="543"/>
+      <line x1="552" y1="585" x2="552" y2="627"/>
+      <line x1="552" y1="585" x2="510" y2="585"/>
+      <line x1="552" y1="585" x2="594" y2="585"/>
+      <line x1="552" y1="585" x2="523" y2="556"/>
+      <line x1="552" y1="585" x2="581" y2="556"/>
+      <line x1="552" y1="585" x2="523" y2="614"/>
+      <line x1="552" y1="585" x2="581" y2="614"/>
+    </g>
+    <circle cx="552" cy="585" r="36" fill="none" stroke="#8AF1FF" stroke-width="2" opacity="0.45"/>
+    <circle cx="552" cy="585" r="36" fill="#00D8FF" opacity="0.045"/>
+    <circle cx="552" cy="585" r="9.5" fill="#E2FBFF" opacity="0.96"/>
+    <circle cx="552" cy="585" r="5.2" fill="#FFFFFF"/>
+    <circle cx="552" cy="543" r="3.8" fill="#C8F7FF" opacity="0.85"/>
+    <circle cx="552" cy="627" r="3.8" fill="#C8F7FF" opacity="0.85"/>
+    <circle cx="510" cy="585" r="3.8" fill="#C8F7FF" opacity="0.85"/>
+    <circle cx="594" cy="585" r="3.8" fill="#C8F7FF" opacity="0.85"/>
+    <circle cx="523" cy="556" r="3" fill="#C8F7FF" opacity="0.7"/>
+    <circle cx="581" cy="556" r="3" fill="#C8F7FF" opacity="0.7"/>
+    <circle cx="523" cy="614" r="3" fill="#C8F7FF" opacity="0.7"/>
+    <circle cx="581" cy="614" r="3" fill="#C8F7FF" opacity="0.7"/>
+  </g>
 </svg>

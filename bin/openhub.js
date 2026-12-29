@@ -1756,14 +1756,11 @@ function cmdBrand(args, flags) {
   // package assets live relative to this script
   const pkgAssets = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'assets');
   const files = [
+    'openhub-logo.svg',
     'openhub-logo-oled-dark.svg',
     'openhub-logo-oled-light.svg',
     'openhub-icon-oled-dark.svg',
     'openhub-icon-oled-light.svg',
-    'openhub-logo-oled-dark.png',
-    'openhub-logo-oled-light.png',
-    'openhub-icon-oled-dark.png',
-    'openhub-icon-oled-light.png',
   ];
   const copied = [];
   for (const f of files) {

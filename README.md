@@ -204,13 +204,13 @@ openhub sync --remote origin --pull
 
 ## Visual identity assets
 
-Terminal logo is the canonical mark. SVG/PNG exports (OLED dark + light) live in `assets/`:
+Terminal logo is the canonical mark. SVG exports (OLED dark + light) live in `assets/`:
 
 ```bash
 openhub brand export --out ./openhub-brand
 ```
 
-Assets: `openhub-logo-oled-{dark,light}.{svg,png}`, `openhub-icon-oled-{dark,light}.{svg,png}`.
+Assets: `openhub-logo.svg` (canonical), `openhub-logo-oled-{dark,light}.svg`, `openhub-icon-oled-{dark,light}.svg`.
 
 ## CLI ergonomics & safety
 
