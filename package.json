@@ -1,0 +1,17 @@
+{
+  "name": "openhub",
+  "version": "0.1.0",
+  "description": "OpenHub — a simple, local-first place to store, share, and agentically share. GitHub simplicity meets Google Docs/Drive calm.",
+  "type": "module",
+  "bin": {
+    "openhub": "./bin/openhub.js"
+  },
+  "scripts": {
+    "start": "node ./bin/openhub.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

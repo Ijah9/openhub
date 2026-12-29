@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="OpenHub icon">
+  <defs>
+    <style>
+      .bg { fill: #FAFAFA; }
+      .muted { stroke: #9aa0a6; fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+      .mint { stroke: #0F9D58; fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1A73E8; fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+      .mint-fill { fill: #0F9D58; }
+      .blue-fill { fill: #1A73E8; }
+      .text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 54px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="512" height="512" rx="96"/>
+  <g transform="translate(256 210)">
+    <path class="muted" d="M-170 -45 C-140 -45 -120 -28 -100 -15 L-60 5" />
+    <path class="mint" d="M-150 -10 C-140 -32 -125 -42 -108 -42 C-90 -42 -76 -28 -72 -10 L-72 28 C-76 48 -92 58 -108 58 C-124 58 -140 48 -148 30" />
+    <path class="muted" d="M170 -45 C140 -45 120 -28 100 -15 L60 5" />
+    <path class="blue" d="M150 -10 C140 -32 125 -42 108 -42 C90 -42 76 -28 72 -10 L72 28 C76 48 92 58 108 58 C124 58 140 48 148 30" />
+    <rect class="mint" x="-60" y="-8" width="60" height="42" rx="8"/>
+    <rect class="blue" x="0" y="-8" width="60" height="42" rx="8"/>
+    <path class="mint" d="M-85 8 L-60 -2 L-60 38 L-85 28 Z" />
+    <path class="blue" d="M85 8 L60 -2 L60 38 L85 28 Z" />
+    <path class="muted" d="M-60 14 L60 14" />
+    <path class="muted" d="M0 -20 L0 -8" />
+    <path class="muted" d="M0 34 L0 50" />
+  </g>
+  <text class="text" x="256" y="395" text-anchor="middle"><tspan class="blue-fill">Open</tspan><tspan class="mint-fill">Hub</tspan></text>
+</svg>

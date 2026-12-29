@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="OpenHub logo">
+  <defs>
+    <style>
+      .bg { fill: #FAFAFA; }
+      .muted { stroke: #9aa0a6; fill: none; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .mint { stroke: #0F9D58; fill: none; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1A73E8; fill: none; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+      .mint-fill { fill: #0F9D58; }
+      .blue-fill { fill: #1A73E8; }
+      .text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .wordmark { font-size: 84px; font-weight: 700; letter-spacing: -1px; }
+      .tag { font-size: 28px; fill: #5f6368; letter-spacing: 0.5px; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="630"/>
+  <!-- two hands shaking mark -->
+  <g transform="translate(600 250)">
+    <!-- left arm -->
+    <path class="muted" d="M-360 -70 C-300 -70 -260 -40 -220 -20 L-120 10" />
+    <path class="mint" d="M-320 -20 C-300 -55 -270 -70 -235 -70 C-200 -70 -175 -45 -170 -20 L-170 40 C-175 70 -205 85 -235 85 C-265 85 -295 70 -310 45" />
+    <path class="mint" d="M-250 -10 L-250 35" />
+    <path class="mint" d="M-210 -10 L-210 35" />
+    <path class="mint" d="M-290 10 L-290 45" />
+    <!-- right arm -->
+    <path class="muted" d="M360 -70 C300 -70 260 -40 220 -20 L120 10" />
+    <path class="blue" d="M320 -20 C300 -55 270 -70 235 -70 C200 -70 175 -45 170 -20 L170 40 C175 70 205 85 235 85 C265 85 295 70 310 45" />
+    <path class="blue" d="M250 -10 L250 35" />
+    <path class="blue" d="M210 -10 L210 35" />
+    <path class="blue" d="M290 10 L290 45" />
+    <!-- handshake/clasp -->
+    <rect class="mint" x="-120" y="-15" width="120" height="70" rx="10"/>
+    <rect class="blue" x="0" y="-15" width="120" height="70" rx="10"/>
+    <path class="muted" d="M-120 20 L120 20" />
+    <path class="mint" d="M-60 -15 L-60 55" />
+    <path class="blue" d="M60 -15 L60 55" />
+    <path class="muted" d="M0 -35 L0 -15" />
+    <path class="muted" d="M0 55 L0 85" />
+    <!-- cuffs -->
+    <path class="mint" d="M-170 10 L-120 -5 L-120 65 L-170 45 Z" />
+    <path class="blue" d="M170 10 L120 -5 L120 65 L170 45 Z" />
+  </g>
+  <!-- wordmark -->
+  <text class="text wordmark" x="600" y="455" text-anchor="middle">
+    <tspan class="blue-fill">Open</tspan><tspan class="mint-fill">Hub</tspan>
+  </text>
+  <text class="text tag" x="600" y="505" text-anchor="middle">store • share • agentically share</text>
+</svg>
