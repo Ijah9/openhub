@@ -194,10 +194,11 @@ function loadIdentity() {
   return { ...(readJsonSafe(k.meta) || {}), publicKeyPem: fs.readFileSync(k.pub, 'utf8'), privateKeyPem: fs.readFileSync(k.priv, 'utf8') };
 }
 function canonicalForSigning(manifest) {
-  // stable subset: exclude signature/signer to avoid circularity
+  // stable subset: exclude signature/signer and local-only fields
   const clone = JSON.parse(JSON.stringify(manifest));
   delete clone.signature;
   delete clone.signer;
+  delete clone.itemId; // local index link, not part of share manifest
   return JSON.stringify(clone);
 }
 function signManifest(manifest) {
@@ -311,10 +312,10 @@ function cmdHelp() {
     m('    openhub ls'),
     m('    openhub share notes.md --agent --to "review-bot"'),
     m('    openhub share notes.md --out ./shared'),
-    m('openhub remote add origin ./my-remote'),
-    m('openhub publish notes.md --remote origin'),
-    m('openhub sync --remote origin --pull'),
-    m('openhub serve --port 8787 --dir ./my-remote'),
+    m('    openhub remote add origin ./my-remote'),
+    m('    openhub publish notes.md --remote origin'),
+    m('    openhub sync --remote origin --pull'),
+    m('    openhub serve --port 8787 --dir ./my-remote'),
     m('    openhub theme dark'),
     '',
     T.fg('  THEMES'),
